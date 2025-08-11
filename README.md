@@ -1,0 +1,1 @@
+NeuroTouch v2 — Core (basado en la primera versión; touch inmediato). Publica en GitHub Pages y abre con ?v=v2 para evitar caché.
